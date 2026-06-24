@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="es"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Para Mamá</title> <link rel="stylesheet" href="style.css"> </head> <body><div id="login" class="contenedor">
+    <h1>🔒 Mensaje Privado</h1>
+
+
+<p>Introduce la contraseña para continuar</p>
+
+<input type="password" id="clave" placeholder="Contraseña">
+
+<br><br>
+
+<button onclick="verificarClave()">
+    Entrar
+</button>
+
+<p id="error"></p>
+
+
+</div>
+
+<div id="contenido" style="display:none;">
+
+
+<div class="contenedor">
+    <h1>Para Mamá ❤️ </h1>
+
+    <audio id="musica" controls loop>
+    <source src="musica.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+</audio>
+
+    <p class="fecha">24 de junio del 2026</p>
+
+    <div class="mensaje">
+
+        <p>
+            mama... 
+            quiero pedirte perdón por no ser un buen ejemplo, por no ser el hijo que te gustaría que fuera, por ya no ser ese niño inocente, por tener que ser un dolor de muelas, por aver cambiado tanto, por mi forma de ser o por mi actitud, por no pensar mis acciones y se que eso ha traído consecuencias de las cuales me arrepentiré toda mi vida, perdóname por haberte echo llorar, por hacer que te preocuparas cuando no tenias por que hacerlo, perdóname por la noche que me encontraste con la bolsa con cristal o por las bolsas con marihuana que has encontrado, se que no soy un buen ejemplo y que eso afectara a Melanie de una forma en la cual nunca me perdonare, perdóname por todo lo malo que he echo, por desaprovechar tantas oportunidades y aver traicionado tu confianza.
+        </p>
+
+        <p>
+           Lamentablemente me toco ser una persona que no sabe tomar consejos, que posiblemente eh escogido el arrepentimiento y no se que sea lo que me pase o por que no me guste estar en la casa, sea lo que me pase se que solo ah traído consecuencias muy malas y por mas que quisiera volver a ser un niño o cambiar mis acciones ya todo esta echo y solo puedo arrepentirme de mis acciones.
+
+        </p>    
+        <p>
+            se que mis acciones no merecen un perdón ni que te olvides de todo lo que he ocasionado, por que la herida solo la he estado haciendo mas grande además de solo echarle sal sin pensar en el dolor que le he ocasionado, pero después de todo se que las cosas que haces por mi son por mi bien. 
+        </p>
+    </div>
+
+    <button onclick="mostrarCorazon()">
+        💔
+    </button>
+
+
+    <p id="corazon"></p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body> 
+</html>
